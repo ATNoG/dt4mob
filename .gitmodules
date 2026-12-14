@@ -1,52 +1,52 @@
 [submodule "dt4mob-gantry-service"]
 	path = dt4mob-gantry-service
-	url = git@github.com:ATNoG/dt4mob-gantry-service.git
+	url = https://github.com/ATNoG/dt4mob-gantry-service.git
 	branch = main
 [submodule "dt4mob-sensor-data-conversion"]
 	path = dt4mob-sensor-data-conversion
-	url = git@github.com:ATNoG/dt4mob-sensor-data-conversion.git
+	url = https://github.com/ATNoG/dt4mob-sensor-data-conversion.git
 	branch = main
 [submodule "dt4mob-level-ams-loader"]
 	path = dt4mob-level-ams-loader
-	url = git@github.com:ATNoG/dt4mob-level-ams-loader.git
+	url = https://github.com/ATNoG/dt4mob-level-ams-loader.git
 	branch = main
 [submodule "dt4mob-data-bridge"]
 	path = dt4mob-data-bridge
-	url = https://github.com/ATNoG/dt4mob-data-bridge
+	url = https://github.com/ATNoG/dt4mob-data-bridge.git
 	branch = main
 [submodule "dt4mob-meteo-populator"]
 	path = dt4mob-meteo-populator
-	url = https://github.com/ATNoG/dt4mob-meteo-populator
+	url = https://github.com/ATNoG/dt4mob-meteo-populator.git
 	branch = main
 [submodule "dt4mob-simulation"]
 	path = dt4mob-simulation
-	url = git@github.com:ATNoG/dt4mob-simulation.git
+	url = https://github.com/ATNoG/dt4mob-simulation.git
 	branch = main
 [submodule "dt4mob-platform"]
 	path = dt4mob-platform
-	url = git@github.com:ATNoG/dt4mob-platform.git
+	url = https://github.com/ATNoG/dt4mob-platform.git
 	branch = main
 [submodule "dt4mob-fireSimulator"]
 	path = dt4mob-fireSimulator
-	url = git@github.com:ATNoG/dt4mob-fireSimulator.git
+	url = https://github.com/ATNoG/dt4mob-fireSimulator.git
 	branch = master
 [submodule "dt4mob-A5sim"]
 	path = dt4mob-A5sim
-	url = git@github.com:ATNoG/dt4mob-A5sim.git
+	url = https://github.com/ATNoG/dt4mob-A5sim.git
 	branch = main
 [submodule "dt4mob-VCItrafficML"]
 	path = dt4mob-VCItrafficML
-	url = git@github.com:ATNoG/dt4mob-VCItrafficML.git
+	url = https://github.com/ATNoG/dt4mob-VCItrafficML.git
 	branch = main
 [submodule "dt4mob-agent-vci"]
 	path = dt4mob-agent-vci
-	url = git@github.com:ATNoG/dt4mob-agent-vci.git
+	url = https://github.com/ATNoG/dt4mob-agent-vci.git
 	branch = main
 [submodule "dt4mob-site"]
 	path = dt4mob-site
-	url = git@github.com:atnog/dt4mob-site
+	url = https://github.com/ATNoG/dt4mob-site.git
 	branch = main
 [submodule "dt4mob-texture-creation"]
 	path = dt4mob-texture-creation
-	url = https://github.com/ATNoG/dt4mob-texture-creation/
+	url = https://github.com/ATNoG/dt4mob-texture-creation.git
 	branch = main
